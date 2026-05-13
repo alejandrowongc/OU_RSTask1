@@ -1,0 +1,1 @@
+/opt/intel/oneapi/compiler/2025.3/bin/icpx -Wl,--dependency-file=CMakeFiles/Solver.dir/link.d CMakeFiles/Solver.dir/src/main.cpp.o -o Solver
